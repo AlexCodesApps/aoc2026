@@ -46,7 +46,7 @@ fourDigitsMax :: Int
 fourDigitsMax = 9999
 
 runAction :: Action -> ScreenState -> ScreenState
-runAction action state = let n = screenNumber state in
+runAction action state' = let n = screenNumber state' in
   ScreenState $ case action of
     Append i -> if n == 0
       then i
